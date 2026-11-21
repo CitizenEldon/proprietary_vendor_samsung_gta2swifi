@@ -3858,6 +3858,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib/libmmjpeg_interface.so",
             ],
             shared_libs: [
+                "libcamera_shim",
                 "libcutils",
                 "liblog",
                 "libqomx_core",
@@ -3885,6 +3886,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib/libmmqjpeg_codec.so",
             ],
             shared_libs: [
+                "libcamera_shim",
                 "libcutils",
                 "liblog",
                 "libmmjpeg",
@@ -3915,6 +3917,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib/libmmqjpegdma.so",
             ],
             shared_libs: [
+                "libcamera_shim",
                 "libcutils",
                 "liblog",
                 "libc++",
