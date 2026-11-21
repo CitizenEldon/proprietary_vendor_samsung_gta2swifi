@@ -165,6 +165,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib/hw/camera.msm8937.so",
             ],
             shared_libs: [
+                "libcrypto",
                 "libcamera_shim",
                 "libcamera_client_gta2s",
                 "liblog",
