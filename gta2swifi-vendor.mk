@@ -245,8 +245,7 @@ PRODUCT_PACKAGES += \
     vendor.qti.gnss@3.0 \
     vendor.qti.gnss@4.0-service \
     vendor.qti.gnss@4.0 \
-    vendor.qti.gnss@4.0-service.xml \
-    loc_launcher
+    vendor.qti.gnss@4.0-service.xml
 
 PRODUCT_PACKAGES += \
     libdiag \
