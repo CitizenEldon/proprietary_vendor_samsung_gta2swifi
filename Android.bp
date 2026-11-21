@@ -1754,6 +1754,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib/libmmcamera2_is.so",
             ],
             shared_libs: [
+                "liblog",
                 "libdl",
                 "libcutils",
                 "libmmcamera_dbg",
@@ -2100,6 +2101,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib/libmmcamera_cac3_lib.so",
             ],
             shared_libs: [
+                "liblog",
                 "libcutils",
                 "libdl",
                 "libOpenCL",
@@ -2368,6 +2370,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib/libmmcamera_hdr_gb_lib.so",
             ],
             shared_libs: [
+                "liblog",
                 "libdl",
                 "libcutils",
                 "libstdc++_vendor",
@@ -3487,6 +3490,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib/libmmcamera_pdaf.so",
             ],
             shared_libs: [
+                "liblog",
                 "libcutils",
                 "libutils",
                 "libmmcamera_dbg",
@@ -3514,6 +3518,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib/libmmcamera_pdafcamif.so",
             ],
             shared_libs: [
+                "liblog",
                 "libcutils",
                 "libutils",
                 "libmmcamera_dbg",
@@ -3575,7 +3580,7 @@ cc_prebuilt_library_shared {
                 "liblog",
                 "libgui",
                 "libEGL",
-                "libGLESv2",
+                "libGLESv3",
                 "libhardware",
                 "libqdMetaData",
                 "libutils",
@@ -3742,6 +3747,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib/libmmcamera_tintless_bg_pca_algo.so",
             ],
             shared_libs: [
+                "liblog",
                 "libdl",
                 "libcutils",
                 "libmmcamera_dbg",
