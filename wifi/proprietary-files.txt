@@ -1,0 +1,22 @@
+# Samsung SM-T380 ITV T380DXS4CUD3, BL NON-HLOS.bin, IMAGE/WCNSS.*
+vendor/firmware/wcnss.b00
+vendor/firmware/wcnss.b01
+vendor/firmware/wcnss.b02
+vendor/firmware/wcnss.b04
+vendor/firmware/wcnss.b06
+vendor/firmware/wcnss.b09
+vendor/firmware/wcnss.b10
+vendor/firmware/wcnss.b11
+vendor/firmware/wcnss.b12
+vendor/firmware/wcnss.mdt
+
+# Samsung SM-T380 ITV T380DXS4CUD3, AP SYSTEM
+vendor/firmware/wlan/prima/grippower.info
+vendor/firmware/wlan/prima/WCNSS_cfg.dat
+vendor/firmware/wlan/prima/WCNSS_qcom_cfg.ini
+vendor/firmware/wlan/prima/WCNSS_qcom_wlan_nv.bin
+vendor/firmware/wlan/prima/WCNSS_wlan_dictionary.dat
+
+# Matched upstream-signed pair from wireless-regdb 2026.05.30-0ubuntu1~24.04.1
+vendor/firmware/regulatory.db
+vendor/firmware/regulatory.db.p7s

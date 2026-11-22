@@ -1,0 +1,17 @@
+# SM-T380 CUD3, also present in the Android 11 tablet vendor tree
+vendor/etc/Bluetooth_cal.acdb:vendor/etc/acdbdata/MTP/msm8952-snd-card-mtp/Bluetooth_cal.acdb;TRYSRCFIRST
+vendor/etc/General_cal.acdb:vendor/etc/acdbdata/MTP/msm8952-snd-card-mtp/General_cal.acdb;TRYSRCFIRST
+vendor/etc/Global_cal.acdb:vendor/etc/acdbdata/MTP/msm8952-snd-card-mtp/Global_cal.acdb;TRYSRCFIRST
+vendor/etc/Handset_cal.acdb:vendor/etc/acdbdata/MTP/msm8952-snd-card-mtp/Handset_cal.acdb;TRYSRCFIRST
+vendor/etc/Hdmi_cal.acdb:vendor/etc/acdbdata/MTP/msm8952-snd-card-mtp/Hdmi_cal.acdb;TRYSRCFIRST
+vendor/etc/Headset_cal.acdb:vendor/etc/acdbdata/MTP/msm8952-snd-card-mtp/Headset_cal.acdb;TRYSRCFIRST
+vendor/etc/Speaker_cal.acdb:vendor/etc/acdbdata/MTP/msm8952-snd-card-mtp/Speaker_cal.acdb;TRYSRCFIRST
+vendor/etc/Tfa9890.cnt:vendor/firmware/tfa98xx.cnt;TRYSRCFIRST
+
+# ELF32 Nokia Panther calibration libraries from mithorium-common
+vendor/lib/libacdb-fts.so
+vendor/lib/libacdbloader.so
+vendor/lib/libacdbrtac.so
+vendor/lib/libadiertac.so
+vendor/lib/libaudcal.so
+# radio supplies the matching 32-bit libdiag.so

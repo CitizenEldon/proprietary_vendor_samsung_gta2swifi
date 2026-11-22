@@ -1,0 +1,2 @@
+# Board-wide proprietary files
+# Component-specific inputs are listed in each component directory.

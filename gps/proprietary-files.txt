@@ -1,0 +1,44 @@
+# Mithorium lineage-24.0. FP3 is 8901.4.A.0019.1. Other files are Panther 00WW_3_240.
+
+# GNSS - from FP3
+vendor/lib64/libasn1cper.so;DISABLE_DEPS
+vendor/lib64/libasn1crt.so;DISABLE_DEPS
+vendor/lib64/libasn1crtx.so;DISABLE_DEPS
+vendor/lib64/libcdfw_remote_api.so;DISABLE_DEPS
+vendor/lib64/libgdtap.so;DISABLE_DEPS
+vendor/lib64/liblowi_client.so;DISABLE_DEPS
+vendor/lib64/libminksocket.so;DISABLE_DEPS
+vendor/lib64/libxtwifi_server_protocol.so;DISABLE_DEPS
+vendor/lib64/libxtwifi_server_protocol_uri_v3.so;DISABLE_DEPS
+
+# GNSS (HIDL) - from FP3
+vendor/etc/vintf/manifest/vendor.qti.gnss@4.0-service.xml
+vendor/lib64/libloc_socket.so;DISABLE_DEPS
+vendor/lib64/vendor.qti.gnss@1.0.so;DISABLE_DEPS
+vendor/lib64/vendor.qti.gnss@1.1.so;DISABLE_DEPS
+vendor/lib64/vendor.qti.gnss@1.2.so;DISABLE_DEPS
+vendor/lib64/vendor.qti.gnss@2.0.so;DISABLE_DEPS
+vendor/lib64/vendor.qti.gnss@2.1.so;DISABLE_DEPS
+vendor/lib64/vendor.qti.gnss@3.0.so;DISABLE_DEPS
+vendor/lib64/vendor.qti.gnss@4.0-service.so;DISABLE_DEPS
+vendor/lib64/vendor.qti.gnss@4.0.so;DISABLE_DEPS
+
+# GNSS (IMPL) - from FP3
+vendor/lib64/hw/vendor.qti.gnss@4.0-impl.so;DISABLE_DEPS
+vendor/lib64/libcdfw.so;DISABLE_DEPS
+vendor/lib64/libdataitems.so;DISABLE_DEPS
+vendor/lib64/libizat_client_api.so;DISABLE_DEPS
+vendor/lib64/libizat_core.so;DISABLE_DEPS
+vendor/lib64/liblbs_core.so;DISABLE_DEPS
+vendor/lib64/libloc_api_v02.so;DISABLE_DEPS
+vendor/lib64/liblocationservice.so;DISABLE_DEPS
+vendor/lib64/liblocationservice_glue.so;DISABLE_DEPS
+vendor/lib64/libpdmapper.so;DISABLE_DEPS
+vendor/lib64/libsynergy_loc_api.so;DISABLE_DEPS
+vendor/lib64/libxtadapter.so;DISABLE_DEPS
+
+# Satellite orbit assistance, from the same FP3 set as the GNSS engine.
+-vendor/bin/xtra-daemon;DISABLE_DEPS
+vendor/lib64/libmmosal.so;DISABLE_DEPS
+vendor/lib64/libqcc_file_agent.so;DISABLE_DEPS
+vendor/lib64/vendor.qti.hardware.qccsyshal@1.0.so;DISABLE_DEPS

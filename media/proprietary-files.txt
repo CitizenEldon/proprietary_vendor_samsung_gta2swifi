@@ -1,0 +1,18 @@
+# Adreno ARM32, from the same mithorium-common graphics revision as display.
+vendor/lib/egl/libq3dtools_adreno.so;SYMLINK=vendor/lib/libq3dtools_adreno.so
+vendor/lib/libC2D2.so
+vendor/lib/libOpenCL.so
+vendor/lib/libc2d30-a3xx.so
+vendor/lib/libc2d30_bltlib.so
+
+# Same compiler build, intact ARM32 text from TheMuppets/proprietary_vendor_samsung_gtowifi
+# 6c3f39621fa61f44c20a10891c694fce61d2ee48, proprietary/vendor/lib/libllvm-qcom.so.
+vendor/lib/libllvm-qcom.so
+
+# SM-T380 T380DXS4CUD3, BL / NON-HLOS.bin / IMAGE
+vendor/firmware/venus.b00
+vendor/firmware/venus.b01
+vendor/firmware/venus.b02
+vendor/firmware/venus.b03
+vendor/firmware/venus.b04
+vendor/firmware/venus.mdt

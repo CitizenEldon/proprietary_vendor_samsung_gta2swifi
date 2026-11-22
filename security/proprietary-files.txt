@@ -1,0 +1,21 @@
+# Samsung SM-T380 T380DXS4CUD3, system/vendor mounted as vendor.
+vendor/bin/qseecomd
+vendor/lib/hw/gatekeeper.msm8937.so
+vendor/lib/hw/keystore.msm8937.so
+vendor/lib/libcrypto.so:vendor/lib/libcrypto-gta2swifi-keymaster.so;FIX_SONAME
+vendor/lib/libdrmfs.so
+vendor/lib/libdrmtime.so
+vendor/lib/libGPreqcancel.so
+vendor/lib/libGPreqcancel_svc.so
+vendor/lib/libqisl.so
+vendor/lib/libQSEEComAPI.so
+vendor/lib/librpmb.so
+vendor/lib/libssd.so
+vendor/lib/libtime_genoff.so
+
+# Widevine 1.3, Nokia Panther 00WW_3_240 via mithorium-common.
+# The ARM64 CDM includes the L3 implementation. OEMCrypto for L1 is optional.
+vendor/bin/hw/android.hardware.drm@1.3-service.widevine
+vendor/etc/vintf/manifest/manifest_android.hardware.drm@1.3-service.widevine.xml
+vendor/lib64/libwvhidl.so
+vendor/lib64/mediadrm/libwvdrmengine.so

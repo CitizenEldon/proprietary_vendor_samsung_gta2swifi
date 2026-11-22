@@ -1,0 +1,45 @@
+# Mithorium lineage-24.0. FP3 is 8901.4.A.0019.1. Other files are Panther 00WW_3_240.
+
+# Peripheral manager - from FP3
+vendor/bin/pm-proxy;DISABLE_DEPS
+vendor/bin/pm-service;DISABLE_DEPS
+vendor/lib64/libperipheral_client.so;DISABLE_DEPS
+
+# QMI - from FP3
+vendor/lib/libdiag.so;DISABLE_DEPS
+vendor/lib/libqmi_cci.so;DISABLE_DEPS
+vendor/lib/libqmi_common_so.so;DISABLE_DEPS
+vendor/lib/libqmi_encdec.so;DISABLE_DEPS
+vendor/lib64/libdiag.so;DISABLE_DEPS
+vendor/lib64/libdsutils.so;DISABLE_DEPS
+vendor/lib64/libidl.so;DISABLE_DEPS
+vendor/lib64/libmdmdetect.so;DISABLE_DEPS
+vendor/lib64/libqdi.so;DISABLE_DEPS
+vendor/lib64/libqmi.so;DISABLE_DEPS
+vendor/lib64/libqmi_cci.so;DISABLE_DEPS
+vendor/lib64/libqmi_client_helper.so;DISABLE_DEPS
+vendor/lib64/libqmi_client_qmux.so;DISABLE_DEPS
+vendor/lib64/libqmi_common_so.so;DISABLE_DEPS
+vendor/lib64/libqmi_csi.so;DISABLE_DEPS
+vendor/lib64/libqmi_encdec.so;DISABLE_DEPS
+vendor/lib64/libqmiservices.so;DISABLE_DEPS
+vendor/lib64/libxml.so;DISABLE_DEPS
+
+# QMI (IRSC) - from FP3
+vendor/bin/irsc_util;DISABLE_DEPS
+
+# QMI (QRTR) - from FP3
+vendor/bin/qrtr-ns;DISABLE_DEPS
+vendor/lib64/libqrtr.so;DISABLE_DEPS
+
+# RIL (RemoteFS) - from FP3
+vendor/bin/rmt_storage;DISABLE_DEPS
+
+# RIL (TFTP) - from FP3
+vendor/bin/tftp_server;DISABLE_DEPS
+
+# QRTR transport - Panther
+vendor/lib64/libqsocket.so;DISABLE_DEPS
+
+# SoC identification - FP3
+vendor/lib64/libsoc_helper.so;DISABLE_DEPS

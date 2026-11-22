@@ -1,0 +1,24 @@
+# Adreno userspace - TheMuppets/proprietary_vendor_xiaomi_mithorium-common
+# e264bd19f6158e9882efa1d7afe28e34bfd8ee4d, proprietary/vendor
+vendor/lib/egl/eglSubDriverAndroid.so
+vendor/lib/egl/libEGL_adreno.so;SYMLINK=vendor/lib/libEGL_adreno.so
+vendor/lib/egl/libGLESv1_CM_adreno.so
+vendor/lib/egl/libGLESv2_adreno.so;SYMLINK=vendor/lib/libGLESv2_adreno.so
+vendor/lib/libCB.so
+vendor/lib/libadreno_utils.so
+vendor/lib/libgsl.so
+vendor/lib/libllvm-glnext.so
+vendor/lib64/egl/eglSubDriverAndroid.so
+vendor/lib64/egl/libEGL_adreno.so;SYMLINK=vendor/lib64/libEGL_adreno.so
+vendor/lib64/egl/libGLESv1_CM_adreno.so
+vendor/lib64/egl/libGLESv2_adreno.so;SYMLINK=vendor/lib64/libGLESv2_adreno.so
+vendor/lib64/libCB.so
+vendor/lib64/libadreno_utils.so
+vendor/lib64/libgsl.so
+vendor/lib64/libllvm-glnext.so
+vendor/lib64/libscalar.so
+vendor/lib64/libsdmextension.so
+
+# Adreno firmware - linux-firmware 20250211, qcom/
+vendor/firmware/a300_pfp.fw
+vendor/firmware/a300_pm4.fw
