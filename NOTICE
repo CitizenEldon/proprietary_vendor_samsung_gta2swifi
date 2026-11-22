@@ -1,0 +1,4 @@
+The generated build definitions describe Samsung factory software and proprietary components from Qualcomm and other donors. The owners retain their copyrights. The notices in licenses/ apply to the indicated inputs. Redistribution of the other binaries requires a separate basis.
+
+Qualcomm GPU firmware: licenses/LICENSE.qcom and licenses/Qualcomm-NOTICE.txt.
+Wireless regulatory database: licenses/wireless-regdb-copyright.
